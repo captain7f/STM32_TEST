@@ -1,0 +1,11 @@
+../Core/Src/main.c:109:9:FIFO_Push	2
+../Core/Src/main.c:119:9:FIFO_Pop	2
+../Core/Src/main.c:129:10:FIFO_Available	1
+../Core/Src/main.c:134:6:UART_SendFromFIFO	4
+../Core/Src/main.c:145:6:HAL_UART_RxCpltCallback	2
+../Core/Src/main.c:154:6:HAL_UART_TxCpltCallback	2
+../Core/Src/main.c:162:6:SendResponse	2
+../Core/Src/main.c:170:6:ProcessCommand	6
+../Core/Src/main.c:219:5:main	8
+../Core/Src/main.c:311:6:SystemClock_Config	4
+../Core/Src/main.c:364:6:Error_Handler	1

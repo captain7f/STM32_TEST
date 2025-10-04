@@ -1,0 +1,12 @@
+# ST-LINK Klon mit SWD-Schnittstelle
+source [find interfacestlink.cfg]
+transport select hla_swd
+
+# Ziel STM32F103C8T6 (F1-Serie)
+source [find targetstm32f1x.cfg]
+
+# Debug-Takt auf 4000 kHz begrenzen (Klone können instabil sein)
+adapter speed 4000
+
+# Reset-Konfiguration für sichere Verbindung
+reset_config srst_only srst_nogate

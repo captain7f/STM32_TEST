@@ -1,0 +1,733 @@
+15:07:30 **** Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart.o"
+arm-none-eabi-gcc "../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart_ex.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart_ex.d" -MT"Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart_ex.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_uart_ex.o"
+arm-none-eabi-gcc -mcpu=cortex-m4 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Core/Startup/startup_stm32l476rgtx.d" -MT"Core/Startup/startup_stm32l476rgtx.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Startup/startup_stm32l476rgtx.o" "../Core/Startup/startup_stm32l476rgtx.s"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32l4xx_hal_msp.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32l4xx_hal_msp.d" -MT"Core/Src/stm32l4xx_hal_msp.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32l4xx_hal_msp.o"
+arm-none-eabi-gcc "../Core/Src/stm32l4xx_it.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32l4xx_it.d" -MT"Core/Src/stm32l4xx_it.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32l4xx_it.o"
+arm-none-eabi-gcc "../Core/Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/syscalls.d" -MT"Core/Src/syscalls.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/syscalls.o"
+arm-none-eabi-gcc "../Core/Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/sysmem.d" -MT"Core/Src/sysmem.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/sysmem.o"
+arm-none-eabi-gcc "../Core/Src/system_stm32l4xx.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/system_stm32l4xx.d" -MT"Core/Src/system_stm32l4xx.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/system_stm32l4xx.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  12372	     12	   1708	  14092	   370c	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+15:08:12 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  12512	     12	   1708	  14232	   3798	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+15:14:55 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12512	     12	   1708	  14232	   3798	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+15:16:57 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  12512	     12	   1708	  14232	   3798	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+15:17:03 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12512	     12	   1708	  14232	   3798	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+00:01:18 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  12512	     12	   1708	  14232	   3798	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+00:01:35 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12512	     12	   1708	  14232	   3798	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+00:30:32 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/gpio.d" -MT"Core/Src/gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/gpio.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32l4xx_hal_msp.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32l4xx_hal_msp.d" -MT"Core/Src/stm32l4xx_hal_msp.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32l4xx_hal_msp.o"
+arm-none-eabi-gcc "../Core/Src/stm32l4xx_it.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32l4xx_it.d" -MT"Core/Src/stm32l4xx_it.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32l4xx_it.o"
+arm-none-eabi-gcc "../Core/Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/syscalls.d" -MT"Core/Src/syscalls.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/syscalls.o"
+arm-none-eabi-gcc "../Core/Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/sysmem.d" -MT"Core/Src/sysmem.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/sysmem.o"
+arm-none-eabi-gcc "../Core/Src/system_stm32l4xx.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/system_stm32l4xx.d" -MT"Core/Src/system_stm32l4xx.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/system_stm32l4xx.o"
+arm-none-eabi-gcc "../Core/Src/usart.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/usart.d" -MT"Core/Src/usart.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/usart.o"
+../Core/Src/gpio.c:76:34: error: unknown type name 'unit16_t'; did you mean 'uint16_t'?
+   76 | void HAL_GPIO_EXIT_EXIT_CALLBACK(unit16_t GPIO_Pin){
+      |                                  ^~~~~~~~
+      |                                  uint16_t
+make: *** [Core/Src/subdir.mk:40: Core/Src/gpio.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+00:31:20 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/gpio.d" -MT"Core/Src/gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/gpio.o"
+../Core/Src/gpio.c:76:29: error: unknown type name 'unit16_t'; did you mean 'uint16_t'?
+   76 | void HAL_GPIO_EXIT_CallBack(unit16_t GPIO_Pin){
+      |                             ^~~~~~~~
+      |                             uint16_t
+make: *** [Core/Src/subdir.mk:40: Core/Src/gpio.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+00:31:51 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/gpio.d" -MT"Core/Src/gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/gpio.o"
+../Core/Src/gpio.c: In function 'HAL_GPIO_EXIT_CallBack':
+../Core/Src/gpio.c:79:28: warning: 'prev_val' may be used uninitialized [-Wmaybe-uninitialized]
+   79 |                 if(prev_val==false){
+      |                            ^
+../Core/Src/gpio.c:77:14: note: 'prev_val' was declared here
+   77 |         bool prev_val;
+      |              ^~~~~~~~
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  12564	     12	   1708	  14284	   37cc	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+00:32:12 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12564	     12	   1708	  14284	   37cc	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+01:18:49 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12564	     12	   1708	  14284	   37cc	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+01:23:01 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/gpio.d" -MT"Core/Src/gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/gpio.o"
+../Core/Src/gpio.c: In function 'HAL_GPIO_EXTI_Callback':
+../Core/Src/gpio.c:79:28: warning: 'prev_val' may be used uninitialized [-Wmaybe-uninitialized]
+   79 |                 if(prev_val==false){
+      |                            ^
+../Core/Src/gpio.c:77:14: note: 'prev_val' was declared here
+   77 |         bool prev_val;
+      |              ^~~~~~~~
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  12612	     12	   1708	  14332	   37fc	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+01:24:10 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/gpio.d" -MT"Core/Src/gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/gpio.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  12624	     12	   1708	  14344	   3808	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+01:24:19 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12624	     12	   1708	  14344	   3808	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+01:27:34 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/gpio.d" -MT"Core/Src/gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/gpio.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  12624	     12	   1708	  14344	   3808	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+01:27:55 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12624	     12	   1708	  14344	   3808	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+08:04:47 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32l4xx_it.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32l4xx_it.d" -MT"Core/Src/stm32l4xx_it.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32l4xx_it.o"
+arm-none-eabi-gcc "../Core/Src/usart.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/usart.d" -MT"Core/Src/usart.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/usart.o"
+../Core/Src/main.c:49:1: error: unknown type name 'unit8_t'; did you mean 'uint8_t'?
+   49 | unit8_t tx_buffer[]="Welcome to my test\n\r";
+      | ^~~~~~~
+      | uint8_t
+../Core/Src/main.c:49:21: error: array of inappropriate type initialized from string constant
+   49 | unit8_t tx_buffer[]="Welcome to my test\n\r";
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:105:30: error: 'hurt1' undeclared (first use in this function); did you mean 'huart1'?
+  105 |           HAL_UART_Transmit(&hurt1,tx_buffer,27,10);
+      |                              ^~~~~
+      |                              huart1
+../Core/Src/main.c:105:30: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:105:36: warning: passing argument 2 of 'HAL_UART_Transmit' from incompatible pointer type [-Wincompatible-pointer-types]
+  105 |           HAL_UART_Transmit(&hurt1,tx_buffer,27,10);
+      |                                    ^~~~~~~~~
+      |                                    |
+      |                                    int *
+In file included from ../Core/Inc/stm32l4xx_hal_conf.h:450,
+                 from ../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../Core/Src/main.c:20:
+../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h:1696:79: note: expected 'const uint8_t *' {aka 'const unsigned char *'} but argument is of type 'int *'
+ 1696 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
+      |                                                                ~~~~~~~~~~~~~~~^~~~~
+make: *** [Core/Src/subdir.mk:40: Core/Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+08:05:32 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:105:30: error: 'hurt1' undeclared (first use in this function); did you mean 'huart1'?
+  105 |           HAL_UART_Transmit(&hurt1,tx_buffer,27,10);
+      |                              ^~~~~
+      |                              huart1
+../Core/Src/main.c:105:30: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Core/Src/subdir.mk:40: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+08:05:54 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+C:/ST/STM32CubeIDE_1.17.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/bin/ld.exe: ./Core/Src/usart.o:C:/Users/FA/MyRePoSitories__/stm32Test/Stm32L476_TEST/Debug/../Core/Src/usart.c:27: multiple definition of `huart1'; ./Core/Src/main.o:C:/Users/FA/MyRePoSitories__/stm32Test/Stm32L476_TEST/Debug/../Core/Src/main.c:45: first defined here
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:64: Stm32L476_TEST.elf] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+08:06:44 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+C:/ST/STM32CubeIDE_1.17.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/bin/ld.exe: ./Core/Src/usart.o:C:/Users/FA/MyRePoSitories__/stm32Test/Stm32L476_TEST/Debug/../Core/Src/usart.c:27: multiple definition of `huart1'; ./Core/Src/main.o:C:/Users/FA/MyRePoSitories__/stm32Test/Stm32L476_TEST/Debug/../Core/Src/main.c:45: first defined here
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:64: Stm32L476_TEST.elf] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+08:07:42 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  15288	     40	   1984	  17312	   43a0	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+08:14:18 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15288	     40	   1984	  17312	   43a0	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+08:19:44 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15288	     40	   1984	  17312	   43a0	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+08:19:47 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15288	     40	   1984	  17312	   43a0	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+08:23:53 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:105:30: error: 'hsart1' undeclared (first use in this function); did you mean 'huart1'?
+  105 |           HAL_UART_Transmit(&hsart1,tx_buffer,27,10);
+      |                              ^~~~~~
+      |                              huart1
+../Core/Src/main.c:105:30: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Core/Src/subdir.mk:40: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+08:24:04 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+C:/ST/STM32CubeIDE_1.17.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/bin/ld.exe: ./Core/Src/usart.o:C:/Users/FA/MyRePoSitories__/stm32Test/Stm32L476_TEST/Debug/../Core/Src/usart.c:27: multiple definition of `huart1'; ./Core/Src/main.o:C:/Users/FA/MyRePoSitories__/stm32Test/Stm32L476_TEST/Debug/../Core/Src/main.c:45: first defined here
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:64: Stm32L476_TEST.elf] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+08:24:37 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  15288	     40	   1848	  17176	   4318	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+08:25:24 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15288	     40	   1848	  17176	   4318	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+08:26:27 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  15288	     40	   1848	  17176	   4318	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+08:26:36 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15288	     40	   1848	  17176	   4318	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+23:48:31 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'uart_send':
+../Core/Src/main.c:61:43: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+   61 |   HAL_UART_Transmit(&huart2, (uint8_t*)s, strlen(s), HAL_MAX_DELAY);
+      |                                           ^~~~~~
+../Core/Src/main.c:23:1: note: include '<string.h>' or provide a declaration of 'strlen'
+   22 | #include "gpio.h"
+  +++ |+#include <string.h>
+   23 | 
+../Core/Src/main.c:61:43: warning: incompatible implicit declaration of built-in function 'strlen' [-Wbuiltin-declaration-mismatch]
+   61 |   HAL_UART_Transmit(&huart2, (uint8_t*)s, strlen(s), HAL_MAX_DELAY);
+      |                                           ^~~~~~
+../Core/Src/main.c:61:43: note: include '<string.h>' or provide a declaration of 'strlen'
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  16992	     12	   1844	  18848	   49a0	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+23:48:54 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  16992	     12	   1844	  18848	   49a0	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+23:49:44 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16992	     12	   1844	  18848	   49a0	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+23:51:43 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16992	     12	   1844	  18848	   49a0	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+00:01:06 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:65:15: error: unknown type name 'bool'
+   65 | static inline bool fifo_empty(const fifo_t *f) {
+      |               ^~~~
+../Core/Src/main.c:69:15: error: unknown type name 'bool'
+   69 | static inline bool fifo_full(const fifo_t *f) {
+      |               ^~~~
+../Core/Src/main.c:73:15: error: unknown type name 'bool'
+   73 | static inline bool fifo_push(fifo_t *f, uint8_t c) {
+      |               ^~~~
+../Core/Src/main.c: In function 'fifo_push':
+../Core/Src/main.c:75:31: error: 'false' undeclared (first use in this function)
+   75 |   if (next == f->tail) return false; // ممتلئ
+      |                               ^~~~~
+../Core/Src/main.c:24:1: note: 'false' is defined in header '<stdbool.h>'; did you forget to '#include <stdbool.h>'?
+   23 | #include <string.h>
+  +++ |+#include <stdbool.h>
+   24 | /* Private includes ----------------------------------------------------------*/
+../Core/Src/main.c:75:31: note: each undeclared identifier is reported only once for each function it appears in
+   75 |   if (next == f->tail) return false; // ممتلئ
+      |                               ^~~~~
+../Core/Src/main.c:78:10: error: 'true' undeclared (first use in this function)
+   78 |   return true;
+      |          ^~~~
+../Core/Src/main.c:78:10: note: 'true' is defined in header '<stdbool.h>'; did you forget to '#include <stdbool.h>'?
+../Core/Src/main.c: At top level:
+../Core/Src/main.c:81:15: error: unknown type name 'bool'
+   81 | static inline bool fifo_pop(fifo_t *f, uint8_t *out) {
+      |               ^~~~
+../Core/Src/main.c: In function 'fifo_pop':
+../Core/Src/main.c:82:29: error: 'false' undeclared (first use in this function)
+   82 |   if (fifo_empty(f)) return false;
+      |                             ^~~~~
+../Core/Src/main.c:82:29: note: 'false' is defined in header '<stdbool.h>'; did you forget to '#include <stdbool.h>'?
+../Core/Src/main.c:85:10: error: 'true' undeclared (first use in this function)
+   85 |   return true;
+      |          ^~~~
+../Core/Src/main.c:85:10: note: 'true' is defined in header '<stdbool.h>'; did you forget to '#include <stdbool.h>'?
+../Core/Src/main.c:86:1: warning: control reaches end of non-void function [-Wreturn-type]
+   86 | }
+      | ^
+../Core/Src/main.c: In function 'fifo_push':
+../Core/Src/main.c:79:1: warning: control reaches end of non-void function [-Wreturn-type]
+   79 | }
+      | ^
+make: *** [Core/Src/subdir.mk:40: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+00:04:35 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  17720	     12	   2116	  19848	   4d88	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+00:04:57 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  17720	     12	   2116	  19848	   4d88	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+17:08:52 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'ProcessCommand':
+../Core/Src/main.c:180:5: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  180 |     sprintf(response, "STM32 OK | RX FIFO: %d | TX FIFO: %d\r\n",
+      |     ^~~~~~~
+../Core/Src/main.c:46:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   45 | #include <stdbool.h>
+  +++ |+#include <stdio.h>
+   46 | /* Private includes ----------------------------------------------------------*/
+../Core/Src/main.c:180:5: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  180 |     sprintf(response, "STM32 OK | RX FIFO: %d | TX FIFO: %d\r\n",
+      |     ^~~~~~~
+../Core/Src/main.c:180:5: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:188:5: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  188 |     sprintf(response, "Temperature: 25.5C\r\n"); // Example
+      |     ^~~~~~~
+../Core/Src/main.c:188:5: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:192:5: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  192 |     sprintf(response, "Unknown command: %s\r\n", cmd);
+      |     ^~~~~~~
+../Core/Src/main.c:192:5: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:293:16: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  293 |                sprintf(msg, "FIFO Status - RX: %d, TX: %d\r\n",
+      |                ^~~~~~~
+../Core/Src/main.c:293:16: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+17:17:17 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'ProcessCommand':
+../Core/Src/main.c:181:5: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  181 |     sprintf(response, "STM32 OK | RX FIFO: %d | TX FIFO: %d\r\n",
+      |     ^~~~~~~
+../Core/Src/main.c:46:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   45 | #include <stdbool.h>
+  +++ |+#include <stdio.h>
+   46 | /* Private includes ----------------------------------------------------------*/
+../Core/Src/main.c:181:5: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  181 |     sprintf(response, "STM32 OK | RX FIFO: %d | TX FIFO: %d\r\n",
+      |     ^~~~~~~
+../Core/Src/main.c:181:5: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:189:5: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  189 |     sprintf(response, "Temperature: 25.5C\r\n"); // Example
+      |     ^~~~~~~
+../Core/Src/main.c:189:5: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:193:5: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  193 |     sprintf(response, "Unknown command: %s\r\n", cmd);
+      |     ^~~~~~~
+../Core/Src/main.c:193:5: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:294:16: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  294 |                sprintf(msg, "FIFO Status - RX: %d, TX: %d\r\n",
+      |                ^~~~~~~
+../Core/Src/main.c:294:16: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+17:17:50 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:46:19: warning: missing terminating ' character
+   46 | #include <stdio.h>'
+      |                   ^
+../Core/Src/main.c:46:19: warning: extra tokens at end of #include directive
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+17:18:00 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+17:18:07 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+17:23:16 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+17:23:24 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+19:20:53 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+19:28:24 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+19:28:33 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+19:33:24 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+19:33:28 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20916	     92	   2772	  23780	   5ce4	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+19:49:14 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L476xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Stm32L476_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\FA\MyRePoSitories__\stm32Test\Stm32L476_TEST\STM32L476RGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Stm32L476_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Stm32L476_TEST.elf
+ 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+arm-none-eabi-objdump -h -S Stm32L476_TEST.elf  > "Stm32L476_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20920	     92	   2772	  23784	   5ce8	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: Stm32L476_TEST.list
+ 
+19:49:21 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20920	     92	   2772	  23784	   5ce8	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+02:28:48 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20920	     92	   2772	  23784	   5ce8	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+03:02:54 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20920	     92	   2772	  23784	   5ce8	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
+03:07:40 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+make -j8 all 
+arm-none-eabi-size  Stm32L476_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20920	     92	   2772	  23784	   5ce8	Stm32L476_TEST.elf
+Finished building: default.size.stdout
+ 
