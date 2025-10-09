@@ -39,18 +39,25 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "i2c.h"
 #include "usart.h"
 #include "gpio.h"
+
+/* Private includes ----------------------------------------------------------*/
+/* USER CODE BEGIN Includes */
 #include <string.h>
 #include <stdbool.h>
 #include <stdio.h>
-/* Private includes ----------------------------------------------------------*/
-/* USER CODE BEGIN Includes */
-
+#include "lm75.h"
+#include "eeprom_at24c64.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
 /* USER CODE BEGIN PTD */
+#define u8	uint8_t
+#define s8	int8_t
+#define u16	uint16_t
+#define s16	int16_t
 
 /* USER CODE END PTD */
 
@@ -65,7 +72,6 @@
 /* USER CODE END PM */
 
 /* Private variables ---------------------------------------------------------*/
-//UART_HandleTypeDef huart1;
 
 /* USER CODE BEGIN PV */
 
@@ -94,6 +100,8 @@ char cmdBuffer[64];
 uint8_t cmdIndex = 0;
 /* USER CODE END PV */
 
+/* Private function prototypes -----------------------------------------------*/
+void SystemClock_Config(void);
 /* USER CODE BEGIN PFP */
 uint8_t FIFO_Push(FIFO_t *fifo, uint8_t data);
 uint8_t FIFO_Pop(FIFO_t *fifo, uint8_t *data);
@@ -104,6 +112,7 @@ void ProcessCommand(char *cmd);
 void SendResponse(const char *msg);
 /* USER CODE END PFP */
 
+/* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 // FIFO Push
 uint8_t FIFO_Push(FIFO_t *fifo, uint8_t data) {
@@ -195,21 +204,14 @@ void ProcessCommand(char *cmd) {
     SendResponse(response);
   }
 }
-/* USER CODE END 0 */
 
-
-
-/* USER CODE END PV */
-
-/* Private function prototypes -----------------------------------------------*/
-void SystemClock_Config(void);
-/* USER CODE BEGIN PFP */
-
-/* USER CODE END PFP */
-
-/* Private user code ---------------------------------------------------------*/
-/* USER CODE BEGIN 0 */
-
+// Redirect printf() → UART2
+int __io_putchar(int ch)
+{
+    uint8_t c = ch;
+    HAL_UART_Transmit(&huart2, &c, 1, HAL_MAX_DELAY);
+    return ch;
+}
 /* USER CODE END 0 */
 
 /**
@@ -243,7 +245,49 @@ int main(void)
   MX_GPIO_Init();
   MX_USART2_UART_Init();
   MX_USART1_UART_Init();
+  MX_I2C1_Init();
+  MX_I2C2_Init();
   /* USER CODE BEGIN 2 */
+
+  //==========i2c=============================
+  LM75_Handle lm75;
+  LM75_Init(&lm75, &hi2c1, 0x48);
+
+
+  // test für lm75
+  // Probe:
+  if (HAL_I2C_IsDeviceReady(&hi2c1, (0x48<<1), 3, 100) == HAL_OK) {
+      printf("✅ LM75 (0x48) bereit\r\n");
+  } else {
+      printf("❌ LM75 (0x48) NICHT bereit\r\n");
+  }
+
+  // Prüfen, ob EEPROM antwortet
+  if (HAL_I2C_IsDeviceReady(&hi2c2, EEPROM_ADDR_8B, 3, 100) == HAL_OK) {
+      printf("✅ EEPROM (0x50) antwortet!\r\n");
+  } else {
+      printf("❌ EEPROM antwortet NICHT!\r\n");
+  }
+
+  // (Optional) Teststring schreiben
+  EEPROM_WriteText(0x0100, "Hello from STM32 via I2C2!");
+
+  // Gelesene Daten an PuTTY ausgeben:
+  printf("Dump ab 0x0100 (64 Bytes):\r\n");
+  EEPROM_PrintBlock(0x0100, 64);
+
+  //
+  uint8_t testdata[4] = {1, 2, 3, 4};
+  HAL_StatusTypeDef st = HAL_I2C_Mem_Write(
+      &hi2c2, 0x50 << 1,
+      0x0000, I2C_MEMADD_SIZE_16BIT,
+      testdata, 4, HAL_MAX_DELAY);
+
+  printf("Write status: %d\r\n", st);
+
+  // --- Dein Code ---
+  AT24C64_Demo();          // Test
+  // ------------------
 
   /* USER CODE END 2 */
 
@@ -251,9 +295,10 @@ int main(void)
   /* USER CODE BEGIN WHILE */
 
 
-  char msg[64];
-  uint32_t lastSend = 0;
-  uint32_t lastStatus = 0;
+//====UART=================================
+//  char msg[64];
+//  uint32_t lastSend = 0;
+//  uint32_t lastStatus = 0;
 
 
   // Start UART RX interrupt
@@ -264,40 +309,41 @@ int main(void)
 
   while (1)
   {
+   /* USER CODE BEGIN WHILE */
+	//==============================================
+	 // Process received data from RX FIFO
+	 uint8_t rxData;
+	 if (FIFO_Pop(&rxFifo, &rxData)) {
+	   // Build command string until newline or carriage return
+	   if (rxData == '\n' || rxData == '\r') {
+		 if (cmdIndex > 0) {
+		   cmdBuffer[cmdIndex] = '\0'; // Null terminate
+		   ProcessCommand(cmdBuffer);
+		   cmdIndex = 0; // Reset buffer
+		 }
+	   }
+	   else if (cmdIndex < sizeof(cmdBuffer) - 1) {
+		 cmdBuffer[cmdIndex++] = rxData;
+	   }
+	 }
+
     /* USER CODE END WHILE */
 
-	  // Process received data from RX FIFO
-	     uint8_t rxData;
-	     if (FIFO_Pop(&rxFifo, &rxData)) {
-	       // Build command string until newline or carriage return
-	       if (rxData == '\n' || rxData == '\r') {
-	         if (cmdIndex > 0) {
-	           cmdBuffer[cmdIndex] = '\0'; // Null terminate
-	           ProcessCommand(cmdBuffer);
-	           cmdIndex = 0; // Reset buffer
-	         }
-	       }
-	       else if (cmdIndex < sizeof(cmdBuffer) - 1) {
-	         cmdBuffer[cmdIndex++] = rxData;
-	       }
-	     }
+    /* USER CODE BEGIN 3 */
 
-	     // Send test message every 2 seconds
-	     uint32_t now = HAL_GetTick();
-	     if (now - lastSend > 100000) {
-	       lastSend = now;
-	       SendResponse("Heartbeat\r\n");
-	     }
 
-	     // Status update every 5 seconds
-	     if (now - lastStatus > 110000) {
-	       lastStatus = now;
-	       sprintf(msg, "FIFO Status - RX: %d, TX: %d\r\n",
-	               FIFO_Available(&rxFifo), FIFO_Available(&txFifo));
-	       SendResponse(msg);
-	     }
+	  HAL_Delay(1000);
 
-	     HAL_Delay(1);
+	  // Tell LM75 need to read from the Temperature register
+	  float tC;
+	  if (LM75_ReadTemperatureC(&lm75, &tC) == HAL_OK) {
+		  u8 tC8= (u8)tC;
+	     // printf("T = %.3f C\r\n", tC);     // fester Format-String!
+	      printf("T = %d C\r\n", tC8);     // fester Format-String!
+	  } else {
+	      printf("LM75: I2C Read Error! ISR=0x%08lX Err=0x%lX\r\n",
+	             hi2c1.Instance->ISR, hi2c1.ErrorCode);
+	  }
 
 
   }
