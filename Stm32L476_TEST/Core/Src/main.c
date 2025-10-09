@@ -254,7 +254,7 @@ int main(void)
   LM75_Init(&lm75, &hi2c1, 0x48);
 
 
-  // test für lm75
+  // test für lm75==============================
   // Probe:
   if (HAL_I2C_IsDeviceReady(&hi2c1, (0x48<<1), 3, 100) == HAL_OK) {
       printf("✅ LM75 (0x48) bereit\r\n");
@@ -262,6 +262,7 @@ int main(void)
       printf("❌ LM75 (0x48) NICHT bereit\r\n");
   }
 
+  // test für EEPROM==============================
   // Prüfen, ob EEPROM antwortet
   if (HAL_I2C_IsDeviceReady(&hi2c2, EEPROM_ADDR_8B, 3, 100) == HAL_OK) {
       printf("✅ EEPROM (0x50) antwortet!\r\n");
@@ -332,7 +333,7 @@ int main(void)
     /* USER CODE BEGIN 3 */
 
 
-	  HAL_Delay(1000);
+	  HAL_Delay(20000);
 
 	  // Tell LM75 need to read from the Temperature register
 	  float tC;
