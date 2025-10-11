@@ -40,6 +40,7 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "i2c.h"
+#include "tim.h"
 #include "usart.h"
 #include "gpio.h"
 
@@ -247,8 +248,10 @@ int main(void)
   MX_USART1_UART_Init();
   MX_I2C1_Init();
   MX_I2C2_Init();
+  MX_TIM2_Init();
   /* USER CODE BEGIN 2 */
-
+  // Timer2
+  HAL_TIM_Base_Start_IT(&htim2);   // <— WICHTIG
   //==========i2c=============================
   LM75_Handle lm75;
   LM75_Init(&lm75, &hi2c1, 0x48);
@@ -346,6 +349,8 @@ int main(void)
 	             hi2c1.Instance->ISR, hi2c1.ErrorCode);
 	  }
 
+	  // Timer2 aller 3 Sekunden Toggle den Led
+	  // no need durch Interrupt
 
   }
   /* USER CODE END 3 */

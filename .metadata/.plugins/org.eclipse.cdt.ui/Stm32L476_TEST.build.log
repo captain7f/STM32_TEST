@@ -1,10 +1,10 @@
-03:46:20 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
+02:19:49 **** Incremental Build of configuration Debug for project Stm32L476_TEST ****
 make -j8 all 
 arm-none-eabi-size  Stm32L476_TEST.elf 
    text	   data	    bss	    dec	    hex	filename
-  31040	    104	   2944	  34088	   8528	Stm32L476_TEST.elf
+  33776	    104	   3024	  36904	   9028	Stm32L476_TEST.elf
 Finished building: default.size.stdout
  
 
-03:46:20 Build Finished. 0 errors, 0 warnings. (took 563ms)
+02:19:49 Build Finished. 0 errors, 0 warnings. (took 317ms)
 
